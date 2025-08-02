@@ -1,0 +1,14 @@
+{
+  "name": "ola-mundao-azure",
+  "version": "1.0.0",
+  "description": "App Node.js simples para Azure exibindo 'Olá Mundão'",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
